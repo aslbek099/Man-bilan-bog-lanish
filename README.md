@@ -1,1 +1,0 @@
-# Man-bilan-bog-lanish
